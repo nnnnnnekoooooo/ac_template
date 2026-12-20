@@ -6,7 +6,7 @@ prep() {
     fi
 
     # 2. テンプレートファイルのパス（ここを自分の環境に合わせて書き換えてください）
-    local TEMPLATE_PATH="/home/nnnnnnekoooooo/comp_prog/ac_template/template.cpp"
+    local TEMPLATE_PATH="/home/xnneko_cp/CP/ac_template/template.cpp"
 
     if [ ! -f "$TEMPLATE_PATH" ]; then
         echo "Error: テンプレートファイルが見つかりません ($TEMPLATE_PATH)"
@@ -19,6 +19,7 @@ prep() {
     # 4. ループでコピー
     for f in {a..f}.cpp; do
         cp "$TEMPLATE_PATH" "$1/$f"
+        code "$1/$f"
     done
 
     echo "Done! Directory '$1' created with templates."
@@ -28,7 +29,7 @@ prep() {
 # テンプレートからファイルを生成する関数
 sprep() {
     # テンプレートファイルのパス（適宜書き換えてください）
-    local TEMPLATE_PATH="/home/nnnnnnekoooooo/comp_prog/ac_template/template.cpp"
+    local TEMPLATE_PATH="/home/xnneko_cp/CP/ac_template/template.cpp"
 
     if [ ! -f "$TEMPLATE_PATH" ]; then
         echo "Error: テンプレートファイルが見てつかりません ($TEMPLATE_PATH)"
